@@ -10,4 +10,6 @@
 | Mahadev   | Tester      | 1 Year     |
 | Shivam   | Manager     | 3 Years    |
 
+![ An image](https://github.com/akash-pawar-pst/Software-Documentation/blob/main/%E2%99%A1.jpeg)
+
 Welcome to the Software-Documentation wiki!

@@ -1,3 +1,8 @@
+# Table of contents
+1. [Heading 1](#heading-1)
+
+2. [Heading 1](#heading-2)
+
 # Heading 1
 
 
